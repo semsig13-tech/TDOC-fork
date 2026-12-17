@@ -16,7 +16,7 @@
 configuration:
   pageTitle: TDOC
   pageTitleSuffix: ""
-  enableSPA: true
+  enableSPA: false
   enablePopovers: true
   analytics:
     provider: plausible
@@ -241,7 +241,7 @@ plugins:
       position: afterBody
       priority: 10
   - source: "@quartz-community/footer"
-    enabled: false 
+    enabled: false
 #  - source: github:jace/quartz5-plugin-footer  # Резервный футер
 #    enabled: true
 #    options:
